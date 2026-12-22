@@ -41,7 +41,3 @@ Pronto quando: <critério observável, de preferência um comando de teste ou co
 Paralelo: <blocos que vão juntos>
 Em aberto: <só o que precisa de decisão da sessão principal; omita se nada>
 ```
-
-## Contexto deste projeto
-
-{{CONTEXTO_DO_PROJETO}}
